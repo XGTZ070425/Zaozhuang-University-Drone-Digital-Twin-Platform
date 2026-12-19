@@ -1,0 +1,53 @@
+.pilot-deck { padding: 10px 12px; color: #f1f0e9; font-size: 13px; line-height: 1.4; min-width: 0; }
+.pilot-deck .p-button { min-height: 32px; padding: 6px 10px; }
+.pilot-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.pilot-heading h2, .pilot-idle-title { display: inline-flex; align-items: center; gap: 6px; margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .25px; line-height: 20px; white-space: nowrap; }
+.pilot-heading h2 svg, .pilot-idle-title svg { color: #e9a36b; flex: 0 0 auto; }
+.pilot-status { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: #a9b9b0; white-space: nowrap; }
+.pilot-status i { width: 5px; height: 5px; border-radius: 50%; background: #859189; }
+.pilot-status.is-on { color: #f0bd97; }
+.pilot-status.is-on i { background: #f0a468; box-shadow: 0 0 0 3px #f0a4682b; }
+.pilot-idle { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
+.pilot-idle-title { font-size: 13px; }
+.pilot-copy { flex: 1 1 220px; min-width: 0; margin: 0; font-size: 12px; line-height: 1.45; color: #b8c6bd; overflow-wrap: anywhere; }
+.pilot-copy.pilot-reason { color: #d9b083; }
+.pilot-toggle { min-height: 32px; flex: 0 0 auto; }
+.pilot-reason { margin: 0; font-size: 12px; color: #d9b083; }
+.pilot-feedback { margin: 0; }
+.pilot-idle > .pilot-feedback { flex: 1 1 100%; }
+.pilot-active { display: flex; flex-direction: column; gap: 6px; }
+.pilot-console { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 14px; }
+.pilot-pad { display: flex; flex-direction: column; gap: 4px; }
+.pilot-grid { display: grid; grid-template-columns: repeat(3, 36px); grid-template-rows: repeat(3, 34px); gap: 4px; }
+.pilot-alt-grid { display: grid; grid-template-columns: repeat(2, 42px); grid-template-rows: repeat(2, 53px); gap: 4px; }
+.pilot-key { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 2px; border: 1px solid #c4d8cc1c; border-radius: calc(9px * var(--site-radius, 1)); background: #a9c0b30f; color: #d5e0d8; font-size: 11px; line-height: 1.15; user-select: none; -webkit-user-select: none; touch-action: none; -webkit-touch-callout: none; }
+.pilot-key kbd { padding: 0 3px; border: 1px solid #ffffff14; border-radius: 3px; background: #0f1f2133; font: inherit; font-size: 10px; color: #8fa298; }
+.pilot-key:hover:not(:disabled) { border-color: #e0b38766; background: #e6ba9320; color: #ffeedd; }
+.pilot-key.is-pressed { border-color: #f0aa72; background: #e59a5f33; color: #ffe9d6; box-shadow: 0 0 0 1px #f0aa7240, inset 0 0 14px #f0a4681f; }
+.pilot-key:disabled { opacity: .45; }
+.pilot-hover-key { background: #0f1f2133; color: #b9c8be; }
+.pilot-hud { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; flex: 1 1 232px; min-width: 0; margin: 0; }
+.pilot-hud > div { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; min-width: 0; padding: 5px 9px; border: 1px solid #ffffff12; border-radius: calc(9px * var(--site-radius, 1)); background: #12262a66; }
+.pilot-hud dt { font-size: 11px; color: #9fb0a7; letter-spacing: .3px; white-space: nowrap; }
+.pilot-hud dd { margin: 0; font-size: 14px; font-weight: 600; color: #eef2ea; white-space: nowrap; }
+.pilot-hud dd small { margin-left: 1px; font-size: 11px; font-weight: 400; color: #9fb0a7; }
+.pilot-side { display: flex; flex-direction: column; gap: 6px; flex: 0 0 auto; }
+.pilot-side .p-button { width: 84px; }
+.pilot-offline-note { margin: 0; font-size: 12px; color: #e7b679; }
+.p-pilot-active-note { display: flex; align-items: flex-start; gap: 7px; margin: 0; font-size: 12px; line-height: 1.55; color: #f0c29c; }
+.p-pilot-active-note svg { flex: 0 0 auto; margin-top: 1px; color: #e9a36b; }
+@media (max-width: 1180px) {
+  .pilot-hud { grid-template-columns: repeat(4, minmax(0, 1fr)); flex-basis: 100%; order: 1; }
+  .pilot-hud > div { flex-direction: column; align-items: flex-start; gap: 0; padding: 4px 8px; }
+}
+@media (max-width: 760px) {
+  .mobile-details .pilot-deck { display: none; }
+  .pilot-deck { padding: 9px 10px; }
+  .pilot-console { gap: 8px; }
+  .pilot-grid { grid-template-columns: repeat(3, 34px); grid-template-rows: repeat(3, 34px); }
+  .pilot-alt-grid { grid-template-columns: repeat(2, 40px); grid-template-rows: repeat(2, 52px); }
+  .pilot-hud { flex-basis: 100%; }
+  .pilot-side { flex-direction: row; flex: 1 1 100%; }
+  .pilot-side .p-button { flex: 1; width: auto; }
+  .pilot-copy { flex-basis: 100%; }
+}
